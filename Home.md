@@ -1,3 +1,3 @@
 ## 気になるもの
-- https://catalog.workshops.aws/amplify-vue3/ja-JP/1-introduction
+- https://aws-samples.github.io/jp-contents-hub/
   - StepFunction系、ETL系
